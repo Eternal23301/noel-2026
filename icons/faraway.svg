@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="sky2" cx="50%" cy="28%" r="82%">
+      <stop offset="0" stop-color="#bfe0f6"/>
+      <stop offset="0.62" stop-color="#7fb0d9"/>
+      <stop offset="1" stop-color="#4c7fae"/>
+    </radialGradient>
+    <linearGradient id="peak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f9ff"/>
+      <stop offset="0.55" stop-color="#cfe4f4"/>
+      <stop offset="1" stop-color="#9cbfdc"/>
+    </linearGradient>
+    <linearGradient id="peak2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fc3e2"/>
+      <stop offset="1" stop-color="#5f8ab2"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef7ff"/>
+      <stop offset="1" stop-color="#b9d4ea"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="238" fill="url(#sky2)"/>
+  <circle cx="366" cy="128" r="36" fill="#fff3c9" opacity="0.85"/>
+  <g fill="#ffffff" opacity="0.8">
+    <circle cx="150" cy="120" r="4"/>
+    <circle cx="210" cy="90" r="3"/>
+    <circle cx="110" cy="180" r="3"/>
+    <circle cx="420" cy="196" r="3"/>
+  </g>
+  <path d="M58 350L190 176l58 72 42-46 112 148z" fill="url(#peak2)"/>
+  <path d="M150 228l40-52 44 54-30-18-18 24-16-16z" fill="#e6f2fb" opacity="0.8"/>
+  <path d="M92 356L236 196l34 42 44-58 108 176z" fill="url(#peak)"/>
+  <path d="M236 196l32 40-18 12-20-20-14 24-12-12z" fill="#ffffff"/>
+  <path d="M56 350c58-24 110-18 168-6s96 14 172-6 68 14 68 14v58H56z" fill="url(#snow)"/>
+  <path d="M336 258c14-12 32-12 46-2l-4 10c-12-8-24-8-36 0z" fill="#f7e3ae"/>
+  <path d="M382 256l20-10-6 16z" fill="#f7e3ae"/>
+  <path d="M332 246l34-12-8 16z" fill="#ffecc5"/>
+  <path d="M288 358c-20-20 8-34 28-42 26-10 46-6 58-22 10-14 6-30 6-30" fill="none" stroke="#d9a95c" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 20"/>
+  <g fill="#ffffff">
+    <path d="M120 392l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
+    <path d="M388 380l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+  </g>
+</svg>
